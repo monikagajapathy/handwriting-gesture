@@ -1,0 +1,7 @@
+tensorflow>=2.12
+opencv-python
+mediapipe
+numpy
+matplotlib
+scikit-learn
+pillow
